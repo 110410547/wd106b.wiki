@@ -3,8 +3,6 @@ Hello
 <a href="http://tw.youtube.com">
    youtube 台灣
 
-   </a>
-!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8">
